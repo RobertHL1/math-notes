@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: roberhl.github.io/math-notes
+  baseUrl: roberhl1.github.io/math-notes
   ignorePatterns:
     - private
     - templates
