@@ -1,5 +1,5 @@
 ---
-title: "Chapter 1, Integers and Number Theory"
+title: "Chapter 1 — Integers and Number Theory"
 ---
 
 ## 1. Squares, Square Roots, and Cubes Review (Exponents)
@@ -859,7 +859,6 @@ Suppose we have 13 cookies and want to split them up into equal groups containin
 Since $13 = 3 \cdot 4 + 1$, we can make four groups containing 3 cookies but have one "left over" cookie we can't distribute fairly without breaking it into equal pieces. In this case gingerbread cookies would be difficult to split evenly, so we will have to just live with four groups of cookies.
 
 > [!note] Definitions
->
 > - 13 is called the **<u>dividend</u>**
 > - 3 is the **<u>divisor</u>**
 > - 4 is the **<u>quotient</u>**
@@ -903,7 +902,6 @@ We can also express any integer as a multiple of three plus some remainder:
 
 > [!example] Example 4.2
 > For each of the following pairs of dividends and divisors, find the quotient and remainder.
->
 > $$
 > \begin{array}{rcl}
 > 10 &=& 3 \cdot \underline{\qquad} + \underline{\qquad}\\
@@ -917,7 +915,6 @@ We can also express any integer as a multiple of three plus some remainder:
 > $$
 
 > [!success]- Solution
->
 > $$
 > \boxed{\begin{aligned}
 > 10&=3\cdot3+1\\
@@ -937,6 +934,7 @@ We can also express any integer as a multiple of three plus some remainder:
 > [!example] Example 4.3
 > A traffic light cycles from green to yellow to red and then back to green. If the light is currently green, what color will it be after 18,555 color changes?
 
+
 > [!success]- Solution
 > $\boxed{\text{Green}}$
 >
@@ -951,46 +949,39 @@ We can actually do this for any positive integer divisor! This is called the Div
 > $$a = dq + r, 0 \le r < d$$
 
 ---
-
 > [!example] Example 4.4
 > Suppose it is 9:00AM and we are using a 24-hour clock. What will the time be in 21,337 minutes?
+
+
 
 > [!success]- Solution
 > $$\boxed{04:37\text{ AM}}$$
 >
 > First, let us determine the minutes. Using the Division Theorem,
->
 > $$
 > 21337 = 60 \cdot 355 + 37.
 > $$
->
 > Therefore, 355 hours and 37 minutes will have passed. Since we
 > started at 9:00 AM, the minutes on the clock will be 37.
 >
 > Next, let us determine the hour. Since there are 24 hours in a
 > day, we apply the Division Theorem again:
->
 > $$
 > 355 = 24 \cdot 14 + 19.
 > $$
->
 > After 14 complete 24-hour cycles, the clock will return to its
 > starting hour of 9. We therefore only need to advance the clock
 > by the remaining 19 hours.
 >
 > Advancing the clock by 19 hours is equivalent to moving it
 > backwards by 5 hours, since
->
 > $$
 > 19 = 24 - 5.
 > $$
->
 > Therefore, the hour on the clock will be
->
 > $$
 > 9 - 5 = 4.
 > $$
->
 > Combining the hour and minutes, the time will be 04:37 (4:37 AM).
 
 ---
@@ -1003,7 +994,6 @@ Finding prime factorizations is an effective but sometimes time consuming way to
 
 The key to this algorithm is the fact that if two numbers a, b have a common divisor d, then d also divides their difference.
 Since the gcd is a common divisor the gcd must also divide the difference.
-
 $$
 d \mid a \text{ AND } d \mid b \implies d \mid a - b
 $$
@@ -1020,11 +1010,11 @@ We will use this fact to make the numbers smaller in the gcd(a, b) part, we can 
 > [!example] Example 5.1
 > Find gcd(990, 720)
 
+
 > [!success]- Solution 5.1
 > $$\boxed{90}$$
 >
 > Subtract the smaller number from the larger one. Keep the smaller number and repeat with the new pair.
->
 > $$
 > \begin{aligned}
 > \gcd(990,720)&=\gcd(270,720) &&(990-720=270)\\
@@ -1033,7 +1023,6 @@ We will use this fact to make the numbers smaller in the gcd(a, b) part, we can 
 > &=\gcd(90,180) &&(270-180=90)
 > \end{aligned}
 > $$
->
 > Since $180=2\cdot90$, the smaller number divides the larger one exactly. We can stop here.
 
 ---
@@ -1050,26 +1039,23 @@ We can use the division theorem to cut down on the number of steps. Note that th
 > [!example] Example 5.2
 > Find gcd(2000, 14400)
 
+
 > [!success]- Solution 5.2
 > $$\boxed{400}$$
 >
 > Divide $14400$ by $2000$, then divide $2000$ by the remainder.
->
 > $$
 > \begin{aligned}
 > 14400&=7\cdot2000+400\\
 > 2000&=5\cdot400+0
 > \end{aligned}
 > $$
->
 > The second division leaves no remainder, so the last nonzero remainder, $400$, is the GCD.
 
 ---
-
 A few facts about LCM and GCFs
 
 The product of two positive integers a and b is equal to the product of their GCF and LCM.
-
 $$
 a\cdot b = gcd(a, b)\cdot lcm[a, b]
 $$
@@ -1077,11 +1063,11 @@ $$
 > [!example] Example 5.3
 > The LCM of a pair of positive integers is 450, and the GCD of the numbers is 6. One of the numbers is 18. What is the other number? (MathCounts Question)
 
+
 > [!success]- Solution 5.3
 > $$\boxed{150}$$
 >
 > Let $n$ be the other integer. The product of the two integers equals the product of their GCD and LCM.
->
 > $$
 > \begin{aligned}
 > 18n&=6\cdot450\\
@@ -1094,7 +1080,6 @@ $$
 ---
 
 We can factor out obvious common factors from GCFs and LCMs:
-
 $$
 \text{For any positive integers a, b, c,}\\\\
 gcd(ac, bc) = c\cdot gcd(a, b)\\\\
@@ -1105,8 +1090,8 @@ $$
 > Find gcd(800, 1800)
 > Find lcm[800, 1800]
 
+
 > [!success]- Solution 5.4
->
 > $$
 > \begin{array}{ll}
 > \text{1)}\ \boxed{200} & \text{2)}\ \boxed{7200}
@@ -1114,7 +1099,6 @@ $$
 > $$
 >
 > **1)** Factor out $100$ from both numbers. Since $18=2\cdot8+2$, we can replace $18$ with the remainder $2$.
->
 > $$
 > \begin{aligned}
 > \gcd(800,1800)&=100\cdot\gcd(8,18)\\
@@ -1125,7 +1109,6 @@ $$
 > $$
 >
 > **2)** Factor out $100$ again. From part 1, $\gcd(8,18)=2$, so we can divide the product of $8$ and $18$ by $2$ to find their LCM.
->
 > $$
 > \begin{aligned}
 > \operatorname{lcm}[800,1800]&=100\cdot\operatorname{lcm}[8,18]\\
