@@ -49,3 +49,5 @@
     display: none !important;
   }
 }
+
+body[data-slug="index"] .graph { display: none; }

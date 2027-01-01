@@ -1,10 +1,13 @@
 ---
-title: Mathematics
+title: Mathematics Resources
 ---
 
-Welcome to my mathematics notes. Select a chapter below to get started.
+A collection of mathematics notes, worked examples,
+and practice worksheets organized by grade level.
 
 ## Grade 8
+
+**[Grade 8 Worksheets](./grade08/worksheets/index.md)**
 
 - [[chapter00_mental_math_arithmetic|Chapter 0 - Mental Math and Arithmetic]]
 - [[chapter01_integers_numbertheory|Chapter 1 - Integers and Number Theory]]
@@ -16,7 +19,7 @@ Welcome to my mathematics notes. Select a chapter below to get started.
 
 ## Grade 9
 
-Coming soon.
+**[Grade 9 Worksheets](./grade09/worksheets/index.md)**
 
 ## Grade 10
 
