@@ -72,7 +72,7 @@ In the previous examples we have been counting BOTH endpoints. Sometimes we will
 > 2. A skating program accepts children who are at least $8$ years old but younger than $13$. How many different whole-number ages are eligible?
 > 3. A library runs a reading challenge every day after July $10$ and before July $18$. How many days does the challenge last?
 
-> [!success]- Solutions
+> [!success]- Solution
 >
 > 1. $\boxed{6\text{ seats}}$ — Seats $4$ and $9$ are both reserved. Count $4,5,6,7,8,9$.
 > 2. $\boxed{5\text{ ages}}$ — An $8$-year-old can join, and a $13$-year-old is too old. Here we include the lower endpoint only, so we have $13 - 8 = 5$ possible ages that are eligible.
