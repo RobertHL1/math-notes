@@ -2,6 +2,15 @@
 title: "Chapter 10 — Counting"
 ---
 
+<div class="pdf-buttons">
+  <a class="pdf-button pdf-complete" href="../../pdfs/grade08/chapter10_counting/chapter10-complete.pdf">
+    PDF — With Solutions
+  </a>
+  <a class="pdf-button pdf-student" href="../../pdfs/grade08/chapter10_counting/chapter10-student.pdf">
+    PDF — Without Solutions
+  </a>
+</div>
+
 # Counting
 
 ---

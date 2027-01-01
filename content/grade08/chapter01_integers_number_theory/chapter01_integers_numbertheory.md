@@ -2,6 +2,15 @@
 title: "Chapter 1 — Integers and Number Theory"
 ---
 
+<div class="pdf-buttons">
+  <a class="pdf-button pdf-complete" href="../../pdfs/grade08/chapter01_integers_number_theory/chapter01-complete.pdf">
+    PDF — With Solutions
+  </a>
+  <a class="pdf-button pdf-student" href="../../pdfs/grade08/chapter01_integers_number_theory/chapter01-student.pdf">
+    PDF — Without Solutions
+  </a>
+</div>
+
 ## 1. Squares, Square Roots, and Cubes Review (Exponents)
 
 ---

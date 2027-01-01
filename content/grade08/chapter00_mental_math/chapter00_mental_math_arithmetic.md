@@ -2,6 +2,15 @@
 title: "Chapter 0 — Mental Math and Arithmetic"
 ---
 
+<div class="pdf-buttons">
+  <a class="pdf-button pdf-complete" href="../../pdfs/grade08/chapter00_mental_math/chapter00-complete.pdf">
+    PDF — With Solutions
+  </a>
+  <a class="pdf-button pdf-student" href="../../pdfs/grade08/chapter00_mental_math/chapter00-student.pdf">
+    PDF — Without Solutions
+  </a>
+</div>
+
 # Mental Math Notes
 
 ## Mental Math and Arithmetic

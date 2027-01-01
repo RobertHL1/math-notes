@@ -12,3 +12,8 @@ replit.nix
 .quartz/
 quartz/cli/tui/dist/
 .turbo/
+
+# Local publishing files
+/pdfs/
+/sync-notes.sh
+

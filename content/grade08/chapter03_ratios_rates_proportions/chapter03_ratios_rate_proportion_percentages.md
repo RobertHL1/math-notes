@@ -2,6 +2,15 @@
 title: "Chapter 3 — Ratios, Rates, Proportions and Percentages"
 ---
 
+<div class="pdf-buttons">
+  <a class="pdf-button pdf-complete" href="../../pdfs/grade08/chapter03_ratios_rates_proportions/chapter03-complete.pdf">
+    PDF — With Solutions
+  </a>
+  <a class="pdf-button pdf-student" href="../../pdfs/grade08/chapter03_ratios_rates_proportions/chapter03-student.pdf">
+    PDF — Without Solutions
+  </a>
+</div>
+
 # Chapter 3, Ratios, Proportions, Rates, Percentages
 ---
 

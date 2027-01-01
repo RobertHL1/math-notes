@@ -1,3 +1,51 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+/* PDF download buttons */
+
+.pdf-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+.pdf-button {
+  display: inline-block;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  color: white !important;
+  text-decoration: none !important;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    filter 0.2s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22);
+    filter: brightness(1.12);
+  }
+
+  &:active {
+    transform: translateY(0);
+    box-shadow: none;
+  }
+}
+
+.pdf-complete {
+  background: #0072B2 !important;
+}
+
+.pdf-student {
+  background: #C65300 !important;
+}
+
+/* Hide download buttons when printing */
+
+@media print {
+  .pdf-buttons {
+    display: none !important;
+  }
+}
